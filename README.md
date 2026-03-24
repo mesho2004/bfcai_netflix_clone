@@ -43,18 +43,3 @@ https://github.com/user-attachments/assets/9a6fd639-e475-49b8-990d-3d89308ebdff
 
 ---
 
-## 👥 Team Collaboration
-This project was built collaboratively using:
-- Git branching workflow  
-- GitHub pull requests & code reviews  
-- Jira task boards  
-
----
-
-## ▶️ How to Run
-
-```bash
-git clone https://github.com/your-repo/movie-app.git
-cd movie-app
-flutter pub get
-flutter run
